@@ -7,6 +7,7 @@
 - [MySQL 数据模型](Data-Model)
 - [接口草案](API-Design)
 - [开发与交付](Development)
+- [千问聊天配置](AI-Setup)
 - [通知与成本](Notifications-and-Costs)
 - [决策与待定项](Decisions)
 
