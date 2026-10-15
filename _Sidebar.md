@@ -2,6 +2,7 @@
 
 - [项目首页](Home)
 - [产品与范围](Product)
+- [v0.1 手机聊天试用版](Trial-Scope)
 - [技术架构](Architecture)
 - [开发路线](Roadmap)
 - [MySQL 数据模型](Data-Model)
