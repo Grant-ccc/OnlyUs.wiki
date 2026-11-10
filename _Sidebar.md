@@ -11,6 +11,7 @@
 - [开发与交付](Development)
 - [DeepSeek 聊天配置](AI-Setup)
 - [李泽言人设样本](Character-Samples)
+- [李泽言大型样本来源](Character-Sources)
 - [通知与成本](Notifications-and-Costs)
 - [决策与待定项](Decisions)
 
