@@ -2,6 +2,7 @@
 
 - [项目首页](Home)
 - [产品与范围](Product)
+- [日常陪伴：当前主线](Daily-Companion)
 - [v0.1 手机聊天试用版](Trial-Scope)
 - [安卓局域网连接](Android-LAN)
 - [技术架构](Architecture)
