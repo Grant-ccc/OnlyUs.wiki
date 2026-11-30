@@ -66,6 +66,12 @@
 
 4B 在这批场景比两个小模型更能把话题接下去，事实边界和短信语气仍需校准。将它留作后续微调候选。正式做训练前后的对照时，需从同一份可训练权重开始，并用同一条件生成两组回复。
 
+### Qwen3 4B 监督微调试验
+
+在 Windows CPU 上加载预量化的 Qwen3-4B-Instruct-2507 NF4 检查点。使用本机 PyTorch 2.8.0、Transformers 4.57.6、PEFT 0.18.1 和 bitsandbytes 0.50.2。权重与分词文件逐一核对校验值。训练及评测使用同一份简短角色提示词。[NF4 检查点](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-bnb-4bit)
+
+训练输入是已保留的 A、D 两段三轮对话。只计算角色回复上的监督损失，按 A、D 顺序各更新一次。冻结底座，使用秩为 4 的 LoRA 更新注意力的查询和值投影旁的 1,474,560 个参数。训练损失 A 从 6.08 降到 5.60，D 从 5.35 降到 4.98。适配器及训练记录保存在本机 `.local/persona-baseline-v1/qwen3-4b-qlora-pilot-01/`。
+
 ## 本机 LoRA 小样本试验
 
 训练脚本在项目根目录的 `scripts/train-persona-pilot.py`。输入是本机 `.local/` 的偏好对照和独立留出场景。使用 Qwen2.5-0.5B-Instruct 的公开权重，在 CPU 上冻结底座，只训练注意力查询和值矩阵旁的 LoRA 参数。训练对比同一段合成对话下的两条路径，按用户评过的偏好调整角色回复的分数，用户消息只作为上下文。未确认的样本继续留在评阅材料中。模型权重来自 Qwen 的 ModelScope 仓库，SHA-256 与 Qwen 在 Hugging Face 发布的权重一致。[Qwen 模型](https://modelscope.cn/models/Qwen/Qwen2.5-0.5B-Instruct) · [官方权重校验值](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/model.safetensors)
