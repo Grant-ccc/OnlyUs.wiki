@@ -1,5 +1,7 @@
 # 开发与交付
 
+2026-12-10：Only Us V1.0 开发准备采用[协作与 Issue 规范](Engineering-Workflow)、[软件设计](Software-Design)及[测试发布规范](Verification-and-Release)。当前完成核对与规范，尚未创建新 Issues 或启动功能开发；下方保留旧工程运行方法。
+
 [返回首页](Home)
 
 ## 目录与入口
