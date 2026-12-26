@@ -23,6 +23,7 @@
 - [安卓局域网连接](Android-LAN)
 - [技术架构](Architecture)
 - [开发路线](Roadmap)
+- [项目状态归档（2026-11-29 至 12-05）](Status-Archive)
 - [MySQL 数据模型](Data-Model)
 - [接口草案](API-Design)
 - [项目结构](Project-Structure)
